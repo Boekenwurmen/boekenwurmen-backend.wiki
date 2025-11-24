@@ -1,4 +1,4 @@
-BACKEND user stories (9)
+BACKEND user stories (9)  
 77. Als speler wil ik een unieke gebruikersnaam kunnen kiezen die nog niet in gebruik is.  
 78. Als speler wil ik dat mijn beslissingen invloed hebben op het verloop van latere hoofdstukken.  
 79. Als speler wil ik dat alle gemaakte keuzes permanent worden opgeslagen.  
