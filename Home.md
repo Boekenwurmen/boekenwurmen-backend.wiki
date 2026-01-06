@@ -6,9 +6,9 @@
 4. [Niet‐functionele userstories](https://github.com/Boekenwurmen/boekenwurmen-frontend/wiki/Niet%E2%80%90functionele-userstories)
 5. [Userstories Frontend](https://github.com/Boekenwurmen/boekenwurmen-frontend/wiki/Userstories-Frontend)
 6. [Wiki ](https://github.com/Boekenwurmen/boekenwurmen-frontend/wiki/Wiki)
+7. [Discord CI-meldingen via Webhooks](https://github.com/Boekenwurmen/boekenwurmen-backend/wiki/Build-fail-notification-(Discord))
 
 ## Backend Table of Contents
 1. [Branching Model](https://github.com/Boekenwurmen/boekenwurmen-backend/wiki/Branching-Model)
 2. [Userstories Backend](https://github.com/Boekenwurmen/boekenwurmen-backend/wiki/Userstories-Backend)
 3. [Wiki](https://github.com/Boekenwurmen/boekenwurmen-backend/wiki/Wiki)
-4. [Discord CI-meldingen via Webhooks](https://github.com/Boekenwurmen/boekenwurmen-backend/wiki/Build-fail-notification-(Discord))
