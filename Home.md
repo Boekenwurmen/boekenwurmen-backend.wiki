@@ -11,3 +11,4 @@
 1. [Branching Model](https://github.com/Boekenwurmen/boekenwurmen-backend/wiki/Branching-Model)
 2. [Userstories Backend](https://github.com/Boekenwurmen/boekenwurmen-backend/wiki/Userstories-Backend)
 3. [Wiki](https://github.com/Boekenwurmen/boekenwurmen-backend/wiki/Wiki)
+4. [Discord CI-meldingen via Webhooks](https://github.com/Boekenwurmen/boekenwurmen-backend/wiki/Build-fail-notification-(Discord))
