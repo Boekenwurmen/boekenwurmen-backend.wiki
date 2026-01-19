@@ -1,27 +1,27 @@
-# Boekenwurmen Backend – Onboarding Guide (v1.0)
+# Boekenwurmen Backend – Onboarding Gids (v1.0)
 
-_Last updated: 2026-01-12_
+_Laatst bijgewerkt: 2026-01-12_
 
-This guide will help new developers and testers quickly onboard to the Boekenwurmen backend project as of Release v1.0. It covers repository setup, environment configuration, features, and major updates for this version.
-
----
-
-## 1. Project Overview
-
-Boekenwurmen is a backend service for managing book stories, user progress, and interactive experiences. It exposes a REST API for frontend integration and supports multiple core features for story-driven applications.
+Deze gids helpt nieuwe ontwikkelaars en testers snel te starten met het Boekenwurmen backend project zoals opgeleverd in Release v1.0. Hier vind je instructies voor installatie, configuratie, functies en belangrijke wijzigingen in deze versie.
 
 ---
 
-## 2. Setup Instructions
+## 1. Projectoverzicht
 
-### 2.1 Prerequisites
+Boekenwurmen is een backend-service voor het beheren van (interactieve) boekverhalen, gebruikersvoortgang en gebruikersaccounts. Het stelt een REST API beschikbaar voor frontend-integratie en ondersteunt meerdere kernfunctionaliteiten voor story-based applicaties.
 
-- **Node.js** (see `package.json` for required version)
+---
+
+## 2. Installatie-instructies
+
+### 2.1 Benodigdheden
+
+- **Node.js** (zie `package.json` voor de vereiste versie)
 - **npm**
-- **Docker** (optional; for containerized deployment)
-- **PostgreSQL** (preferred database)
+- **Docker** (optioneel, voor containerisatie)
+- **PostgreSQL** (voorkeur voor database)
 
-### 2.2 Clone & Install
+### 2.2 Repository Klonen & Installeren
 
 ```bash
 git clone https://github.com/Boekenwurmen/boekenwurmen-backend.git
@@ -29,84 +29,84 @@ cd boekenwurmen-backend
 npm install
 ```
 
-### 2.3 Environment Variables
+### 2.3 Omgevingsvariabelen instellen
 
-- Copy the example env file to create your own:
+- Maak een kopie van het voorbeeldbestand voor omgevingsvariabelen:
   ```bash
   cp .env.example .env
   ```
-- Update `.env` with your local settings (database URL, secrets, etc.).
+- Pas `.env` aan met je eigen instellingen (database URL, secrets, etc.).
 
-### 2.4 Database Setup
+### 2.4 Database opzetten
 
-- **Migrate:**  
+- **Migreren:**  
   ```bash
   npx prisma migrate dev
   ```
-- **Seed (optional):**  
+- **Seed (optioneel):**  
   ```bash
   npm run seed
   ```
 
 ---
 
-## 3. Running the App
+## 3. Applicatie uitvoeren
 
 - **Development server:**  
   ```bash
   npm run dev
   ```
-- **Production:**  
+- **Productie:**  
   ```bash
   npm run build
   npm start
   ```
-- **With Docker:**  
+- **Met Docker:**  
   ```bash
   docker-compose up --build
   ```
 
 ---
 
-## 4. Main Features & v1.0 Updates
+## 4. Belangrijkste Features & v1.0 Updates
 
-### Major additions and improvements:
-- Docker support and deployment configuration files.
-- Example `.env` file for environment setup.
-- DB commands and onboarding notes added to README.
-- Administrator backend page.
-- Interactive story loading and management from the database.
-- Language switch support.
-- Improved notification system (Discord).
-- Expanded CI/CD support (`develop` branch included).
-- Bugfixes in user login/auth, data ignore in version control, and more.
+### Belangrijkste toevoegingen en verbeteringen:
+- Docker-ondersteuning en configuratiebestanden voor deployment.
+- Voorbeeld `.env` bestand voor snelle installatie.
+- Database-commando’s en onboarding toegevoegd aan de README.
+- Backend functionaliteit voor beheerder (admin).
+- Verhalen worden nu uit de database geladen.
+- Ondersteuning voor meerdere talen (language switch).
+- Verbeterd notificatiesysteem (o.a. Discord).
+- Verbeterde CI/CD (develop branch inbegrepen).
+- Diverse bugfixes voor login/auth en data die niet in versiebeheer hoort.
 
-> See [Release v1.0 notes](https://github.com/Boekenwurmen/boekenwurmen-backend/releases/tag/v1.0) and pull requests for further detail.
+> Zie [Release v1.0](https://github.com/Boekenwurmen/boekenwurmen-backend/releases/tag/v1.0) en de gekoppelde pull requests voor details.
 
 ---
 
-## 5. Contributing & Testing
+## 5. Bijdragen & Testen
 
-- Please read any contributing guidelines prior to submitting PRs.
-- For new features, update this onboarding file as needed.
-- **Tests:**  
+- Lees eventuele bijdrage-richtlijnen voorafgaand aan een pull request.
+- Werk dit onboarding-bestand bij wanneer relevante features veranderen.
+- **Testen draait u zo:**  
   ```bash
   npm test
   ```
 
 ---
 
-## 6. Further Resources
+## 6. Meer informatie
 
 - [Releases & Changelog](https://github.com/Boekenwurmen/boekenwurmen-backend/releases)
-- Main README.md in the repository
+- Zie de hoofd-README.md in de repository
 
 ---
 
 ## 7. Support
 
-For setup assistance or to report an onboarding issue, reach out to the maintainers or open a GitHub Discussion.
+Vraag hulp aan beheerders of open een GitHub Discussion indien je ergens niet uitkomt tijdens de onboarding.
 
 ---
 
-**Welcome to the project and happy coding!**
+**Welkom bij het project en veel programmeerplezier!**
